@@ -1,4 +1,4 @@
-Page last update: [56868292c0d2fb9609ee18f6bdee2685e82feb2d](https://github.com/frekkanzer2/Unity-Multi-Controller-Support/commit/56868292c0d2fb9609ee18f6bdee2685e82feb2d)
+Page last update: [86f3c8ce774fa336f6b75b43abfe45c7b9454e89](https://github.com/frekkanzer2/Unity-Multi-Controller-Support/commit/86f3c8ce774fa336f6b75b43abfe45c7b9454e89)
 
 ***
 
