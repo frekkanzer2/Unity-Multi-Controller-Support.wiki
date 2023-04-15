@@ -2,14 +2,14 @@ Page last update: [56868292c0d2fb9609ee18f6bdee2685e82feb2d](https://github.com/
 
 ***
 
-# GamepadManager (static)
+# GamepadManager (class - static)
 ## Properties
 `Instance:GamepadManager` Get the GamepadManager instance if exists
 ## Methods
 
 ***
 
-# GamepadManager (instance)
+# GamepadManager (class - instance)
 ## Properties
 `MainGamepad:IGamepad` Get the main gamepad of the game (it's useful to see who is the first player)
 
