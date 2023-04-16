@@ -1,4 +1,4 @@
-Page last update: [86f3c8ce774fa336f6b75b43abfe45c7b9454e89](https://github.com/frekkanzer2/Unity-Multi-Controller-Support/commit/86f3c8ce774fa336f6b75b43abfe45c7b9454e89)
+Page last update: [768af94eda47136a3391c9a4f98f094e776e2261](https://github.com/frekkanzer2/Unity-Multi-Controller-Support/commit/768af94eda47136a3391c9a4f98f094e776e2261)
 
 ***
 
@@ -21,4 +21,14 @@ Page last update: [86f3c8ce774fa336f6b75b43abfe45c7b9454e89](https://github.com/
 
 `AddAssociation(int playerNumber, int gamepadId):void` Save an association between specified player and gamepad
 
+`GetAssociationByPlayerNumber(int playerNumber):PlayerControllerAssociationDto` Get the association related to the specified player number
+
+`GetAssociationByGamepadId(int gamepadId):PlayerControllerAssociationDto` Get the association related to the specified gamepad id
+
 `RemoveAssociation(int playerNumber, int gamepadId):void` Remove every association between specified player and gamepad
+
+`GetGamepadById(int id):IGamepad` Get the gamepad with the specified id
+
+`GetGamepadByIndex(int index):IGamepad` Get the gamepad indexed with the specified value inside the Gamepad Manager
+
+`GetGamepadByAssociation(PlayerControllerAssociationDto pcaDto):IGamepad` Get the gamepad related to the specified association
